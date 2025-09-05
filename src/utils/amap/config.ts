@@ -9,4 +9,4 @@ export const MassMarksStyles = priceIcons
         url: icon,
         size: [30, 30],
         anchor: "center",
-    }));
+    })) as unknown as AMap.MassMarkersStyleOptions[];
